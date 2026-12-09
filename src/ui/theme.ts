@@ -1,0 +1,17 @@
+export const C = {
+  bg: '#F4F6F9',
+  card: '#FFFFFF',
+  line: '#E2E7EE',
+  text: '#13202E',
+  dim: '#5D6B7C',
+  brand: '#0B6E6E',
+  brandSoft: '#E3F2F1',
+  ok: '#1E8E5A',
+  okSoft: '#E5F5EC',
+  info: '#3A6EA5',
+  infoSoft: '#E8F0F9',
+  warn: '#B7791F',
+  warnSoft: '#FDF3E1',
+  bad: '#C53030',
+  badSoft: '#FDECEC',
+};

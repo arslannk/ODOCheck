@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "OdoCheck",
+    "slug": "odo-check",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.arslannk.odocheck",
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "OdoCheck connects to your WiFi OBD adapter on the local network to read the car's distance counters.",
+        "NSBluetoothAlwaysUsageDescription": "OdoCheck uses Bluetooth to connect to your OBD adapter.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.arslannk.odocheck",
+      "permissions": [
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "neverForLocation": true,
+          "bluetoothAlwaysPermission": "OdoCheck uses Bluetooth to connect to your OBD adapter."
+        }
+      ],
+      "expo-localization"
+    ]
+  }
+}
